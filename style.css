@@ -1,0 +1,207 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 8%;
+
+    background:#111827;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+}
+
+.logo{
+    color:#14b8a6;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    padding:50px;
+}
+
+.hero-content{
+    width:50%;
+}
+
+.hero-content h1{
+    font-size:55px;
+    color:#14b8a6;
+}
+
+.hero-content h2{
+    margin:15px 0;
+}
+
+.hero-content p{
+    margin-bottom:25px;
+    line-height:1.6;
+}
+
+.btn{
+
+    background:var(--main-color);
+
+    color:white;
+
+    padding:14px 30px;
+
+    border-radius:30px;
+
+    text-decoration:none;
+
+    transition:0.3s;
+
+}
+
+.btn:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 0 20px rgba(20,184,166,0.5);
+
+}
+
+.hero-image img{
+    width:350px;
+    height:350px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid var(--main-color);
+
+    box-shadow:0 0 30px rgba(20,184,166,0.4);
+}
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#14b8a6;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+
+   -webkit-backdrop-filter: blur(10px);
+backdrop-filter: blur(10px);
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    padding:30px;
+
+    border-radius:20px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill{
+    background:#14b8a6;
+    color:black;
+    padding:10px 20px;
+    border-radius:20px;
+    font-weight:bold;
+}
+
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.project-card{
+
+    background:#1e293b;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    transition:0.4s;
+
+    cursor:pointer;
+
+}
+
+.contact-box{
+    background:#1e293b;
+    padding:25px;
+    border-radius:10px;
+}
+
+.contact-box p{
+    margin:15px 0;
+}
+
+.contact-box a{
+    color:#38bdf8;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+}
+
+@keyframes float{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-20px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
